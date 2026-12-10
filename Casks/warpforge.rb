@@ -1,18 +1,18 @@
 cask "warpforge" do
-  version "0.37.0"
+  version "0.37.1"
 
   on_macos do
     on_arm do
-      sha256 "ebb3f8358ef4f6d24a2656ad4e33e7e985c7ee886dd9b0d2f85d6f6948ea205a"
+      sha256 "f6d1a3f1426e4ac45d37bd6097dbe0edfd28cb87245b52d8a18785de441170f5"
       url "https://github.com/warpforgehq/warpforge/releases/download/v#{version}/Warpforge_#{version}_aarch64.dmg"
     end
     on_intel do
-      sha256 "335a506fc6a80e0f4f432be078c5ebe31d89138cf2136922ce05d87dd9351f75"
+      sha256 "31bb0b9937c61dfd39fa1bdc38e080fccb73cff97ec5c415828e016460a50807"
       url "https://github.com/warpforgehq/warpforge/releases/download/v#{version}/Warpforge_#{version}_x64.dmg"
     end
   end
   on_linux do
-    sha256 "da239a229754c03b99ee8d7629189af3ec2feeaf28e83d9515f14b32da07537a"
+    sha256 "64969a2d77c39a6fbe01de107561ea8d7ad33b94087d5122e64492b8cb5d803c"
     url "https://github.com/warpforgehq/warpforge/releases/download/v#{version}/Warpforge_#{version}_amd64.AppImage"
   end
 
